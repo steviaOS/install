@@ -1,30 +1,31 @@
-# tiny menu items
+echo "tiny menu items"
 defaults -currentHost write -globalDomain NSStatusItemSpacing -int 0
 defaults -currentHost write -globalDomain NSStatusItemSelectionPadding -int 0
-# move window with trackpad/mouse without having to target the small titlebar. Move windows by hitting Command-Control and clicking anywhere in the window. Log to take effect.
+echo "move window with trackpad/mouse without having to target the small titlebar. Move windows by hitting Command-Control and clicking anywhere in the window. Log to take effect."
 defaults -currentHost write -g NSWindowShouldDragOnGesture -bool true
-# Window animations are slow by default. Moving windows left, right and zooming can be sped up by entering the following in your terminal:
+echo "Window animations are slow by default. Moving windows left, right and zooming are sped up."
 defaults -currentHost write -g NSWindowResizeTime -float 0.065
-# dock reveal speed
+echo "faster dock reveal speed"
 defaults write com.apple.dock autohide-time-modifier -float 0.4; killall Dock
 
-### finder
-# by default show hidden files
+echo "finder by default show hidden files"
 defaults write com.apple.finder AppleShowAllFiles yes
-# make finder quittable via the Finder menu or cmd-Q
+echo "finder quittable via the Finder menu or cmd-Q"
 defaults write com.apple.finder QuitMenuItem -bool true
 
+echo "installing brew..."
 # Homebrew: [user types in password & hits enter]
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" # -f fails silently on HTTP errors    -s hides progress bars    -S shows errors if -s fails    -L follows redirects
+echo "installing brew formulae and casks"
 brew install cmake sqlite ffmpeg tmux  # standard
 brew install neovim nginx fzf zoxide ripgrep # personal preference
 brew install cliclick duti # automation
 brew install ketch # ai
 # gui
-brew install vlc iterm2 ttydf
+brew install vlc iterm2 ttyd
 brew install --cask firefox@developer-edition keycastr
 
-### Default apps:
+echo "setting default apps with duti..."
 duti -s com.googlecode.iterm2 sh all
 #duti -s com.apple.automator.Open-with-Vim public.data all
 #duti -s com.apple.automator.Open-with-Vim xml all
