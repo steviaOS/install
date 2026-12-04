@@ -160,5 +160,8 @@ mkdir -p ~/scripts
 git clone https://github.com/steventheworker/scripts.git "$HOME/scripts"
 # ~/scripts/shell/compile-all-applescripts.sh
 
+progressLog "cloning steventheworker/zshconfig into ~/.zshconfig"
+mkdir -p ~/.zshconfig
+git clone https://github.com/steventheworker/zshconfig.git "$HOME/.zshconfig"
+
 progressLog "steviaOS install.sh completed successfully. Log out/reboot to see tiny menu items and use ctrl+command+drag windows."
-progressLog "optional: brew install steviaos-zshconfig"

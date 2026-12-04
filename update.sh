@@ -7,3 +7,4 @@ pushd "$HOME/Library/Mobile Documents/com~apple~CloudDocs/safari-userscripts" &&
 pi update
 # llama.cpp?
 pushd "$HOME/scripts" && git pull && popd
+pushd "$HOME/.zshconfig" && git pull && popd
