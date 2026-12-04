@@ -32,4 +32,10 @@ PasswordAuthentication no, PubkeyAuthentication yes
 - Try the (built) llama.cpp: Ling 3 Tiny Download (6.97gb) `hf download hf://bartowski/Ling-3.0-tiny-GGUF/Ling-3.0-tiny-Q6_K_L.gguf --local-dir ~/proj/cpp/llama.cpp`
 
 ### Updating
-`~/scripts/steviaOS/update.sh` or `steviaOS-update`
+```
+steviaOS-update
+```
+or 
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/steviaOS/install/HEAD/update.sh)"
+```

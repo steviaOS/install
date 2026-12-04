@@ -163,5 +163,10 @@ git clone https://github.com/steventheworker/scripts.git "$HOME/scripts"
 progressLog "cloning steventheworker/zshconfig into ~/.zshconfig"
 mkdir -p ~/.zshconfig
 git clone https://github.com/steventheworker/zshconfig.git "$HOME/.zshconfig"
+cat > "$HOME/.zprofile" <<'EOF'
+  export ZDOTDIR=$HOME/.zshconfig
+EOF
+mv .zsh_history ~/.zshconfig/.zsh_history
+source .zprofile
 
 progressLog "steviaOS install.sh completed successfully. Log out/reboot to see tiny menu items and use ctrl+command+drag windows."
