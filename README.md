@@ -16,7 +16,7 @@ what the script does
 8. Install ~/scripts ([github.com/steventheworker/scripts](github.com/steventheworker/scripts)) and ~/.zshconfig ([github.com/steventheworker/zshconfig](github.com/steventheworker/scripts))
 9. ~~Installs (jupyter) notebook-playground~~ soon
 
-**soon:** picohook & plugins, ~/.zshconfig
+**soon:** picohook & plugins, framebundle, goop
 
 &nbsp;
 <hr>

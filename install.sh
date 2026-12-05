@@ -166,7 +166,9 @@ git clone https://github.com/steventheworker/zshconfig.git "$HOME/.zshconfig"
 cat > "$HOME/.zprofile" <<'EOF'
   export ZDOTDIR=$HOME/.zshconfig
 EOF
-mv .zsh_history ~/.zshconfig/.zsh_history
-source .zprofile
+mv ~/.zsh_history ~/.zshconfig/.zsh_history
+touch "$HOME/scripts/config/gotomodel" "$HOME/scripts/config/LOCALHOST_AI_MACHINE_NAME"
+cp ~/scripts/config/ai-settings.example ~/scripts/config/ai-settings
+source ~/.zprofile
 
 progressLog "steviaOS install.sh completed successfully. Log out/reboot to see tiny menu items and use ctrl+command+drag windows."

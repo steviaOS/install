@@ -5,6 +5,6 @@ pushd "$HOME/Library/Mobile Documents/com~apple~CloudDocs/safari-userscripts" &&
 # ttyd-iframe-tabs
 # nginx?
 pi update
-# llama.cpp?
+# ~/scripts/shell/ai/update-llama.sh
 pushd "$HOME/scripts" && git pull && popd
 pushd "$HOME/.zshconfig" && git pull && popd
